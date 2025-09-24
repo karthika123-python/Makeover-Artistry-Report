@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makeover Artistry Website - Project Report</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: saddlebrown;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 2px 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: saddlebrown;
+      margin-top: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: #f2e0d2;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    .container1{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        justify-content: center;
+        align-items: center;
+    }
+    .card1 img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+    }
+    .makeup img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+    }
+    .box1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        width: 500px;
+        background-color: white;
+    }
+    .box img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: saddlebrown;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Makeup Artistry Website - Project Report</h1>
+    <p>Duration: 22nd - 25th September, 2025</p>
+    <p>Developed by:Vetri IT Systems Pvt Ltd</p>
+  </header>
+  
+  <div class="container">
+    <h2>Executive Summary</h2>
+    <p>The Makeover Artistry project is a responsive e-commerce website designed to showcase and different function makeup booking in online.The platform provides customers with an easy browsing experience, detailed product pages, and secure booking/checkout options.</p>
+    <p>User-friendly navigation across devices. Clear categorization of cakes and services.Professional, responsive design with a clean UI.</p>
+
+    <h2>Project Team</h2>
+    <table>
+      <tr><th>Role</th><th>Name</th></tr>
+      <tr><td>Project Manager</td><td>Alagumari</td></tr>
+      <tr><td>Designer</td><td>Malathy</td></tr>
+      <tr><td>Developer</td><td>Karthika M</td></tr>
+      <tr><td>Tester</td><td>Yogavarshini</td></tr>
+    </table>
+
+    <h2>Technology Stack</h2>
+    <table>
+      <tr><th>Frontend</th><td>HTML, CSS, JavaScript</td></tr>
+      <tr><th>Server</th><td>Ngnix, Gunicorn, VPS</td></tr>
+    </table>
+
+    <h2>Project Scope</h2>
+    <ul>
+      <li><b>Product Catalog</b> - Party makeup, saree draping, bridal makeup, etc.</li>
+      <li><b>Services</b> - Book Now & checkout our page</li>
+      <li><b>Login & Sign Up</b> - facility to login and signup our website</li>
+      <li><b>Appointment Booking</b> - Customer can book appointment what day they want</li>
+    </ul>
+
+    <h2>Project Modules</h2>
+    <table>
+      <tr><th>Module</th><th>Description</th></tr>
+      <tr><td>Home Page</td><td>Showcase hero section, featured services, and categories</td></tr>
+      <tr><td>Service Page</td><td>Lists bridal makeup, party makeup, hairstyling, saree draping, etc</td></tr>
+      <tr><td>Portfolio</td><td>Individual makeup look</td></tr>
+      <tr><td>About Us</td><td>Details of about us and contact page</td></tr>
+      <tr><td>Checkout</td><td>Secure checkout system and easily book our service</td></tr>
+      <tr><td>Login & Sign Up</td><td>Customer can easily join with us through login and sign up</td></tr>
+    </table>
+    <h2>project Code</h2>
+    <p>Below is a snippet from the base template used in the Makeover Artistry Project:
+    <code>
+    <div class="container1">
+        <div class="card1">
+            <h3>BRIDAL <br>MAKEUP</h3>
+            <a href="bridalpackages.html"><button type="submit">BOOK NOW</button></a>
+        </div>
+        <div class="card1">
+            <img src="image2 - Copy.jpeg" alt="Image 1">
+        </div>
+        <div class="card1">
+            <h3>PARTY<br>MAKEUP</h3>
+            <a href="bridalpackages.html"><button type="submit">BOOK NOW</button></a>
+        </div>
+    </div>
+    <div class="container2">
+        <div class="makeup">
+            <img src="image6 - Copy.png" alt="Image">
+        </div>
+        <div class="quotes">
+            <h3>Why Choose US ?</h3>
+            <ul>
+                <li>Industry standard quality products</li>
+                <li>Bridal Makeup and hairstyling services provided by<br>friendly certified professionals with advanced<br>techniques</li>
+                <li>Certified bridal makeup and hairstyling professionals<br>at affordable budgets</li>
+            </ul>
+        </div>
+    </div>
+    <div class="testimonial">
+        <div class="testimonial-card">
+        <div class="review-card">
+                <div class="name-icon">P</div>
+                <h4>Prakash</h4>
+        </div>
+            <div class="stars">★★★★★</div>
+            <p>Google overall rating BookingMyna</p>
+        </div>
+        <div class="testimonial-card">
+        <div class="review-card">
+                <div class="name-icon">M</div>
+                <h4>Manoj Panda</h4>
+        </div>
+        <div class="stars">★★★★★</div>
+            <p>Service  is good</p>
+        </div>
+        <div class="testimonial-card">
+        <div class="review-card">
+                <div class="name-icon">S</div>
+                <h4>Shanvi Shree</h4>
+        </div>
+            <div class="stars">★★★★★</div>
+            <p>Very Quick Response with goog artist</p>
+        </div>
+        </div>
+    </div>
+    <script>
+        const hamburger=document.getElementById("hamburger");
+        const navbar=document.getElementById("navbar");
+         hamburger.addEventListener("click",()=>{
+            navbar.classList.toggle("show");
+         });
+    </script>
+    </code>
+    </p>
+    <h2>Project Screenshorts</h2>
+    <p>Sample screenshorts from the Cake Shop web application</p>
+    <div class="box1">
+            <div class="box"><img src="home.jpeg" alt="Home"></div>
+            <div class="box"><img src="services.jpeg" alt="Services"></div>
+            <div class="box"><img src="portfolio.jpeg" alt="Portfolio"></div>
+            <div class="box"><img src="aboutus.jpeg" alt="About Us"></div>
+            <div class="box"><img src="contact.jpeg" alt="Contact"></div>
+            <div class="box"><img src="login.jpeg" alt="Login"></div>
+            <div class="box"><img src="signup.jpeg" alt="SignUp"></div>
+            <div class="box"><img src="bridalpackages.jpeg" alt="Schedule"></div>
+            <div class="box"><img src="schedule.jpeg" alt=""></div>
+            <div class="box"><img src="schedulenext.jpeg" alt="Schedule Next"></div>
+            <div class="box"><img src="clientdetails.jpeg" alt="Clients"></div>
+
+     </div>
+    <h2>Conclusion</h2>
+    <p>The Makeover Artistry project provides a complete digital platform for customers to book an appointment online easily. 
+    With a user-friendly interface, secure payments, the system ensures 
+    both customer satisfaction and smooth business operations.</p>
+  </div>
+</body>
+</html>
